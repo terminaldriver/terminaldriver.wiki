@@ -75,3 +75,13 @@ public class AppTest {
 	}
 }
 ```
+
+### Run the test
+One of the best ways to run the test is within an IDE such as Eclipse.  However, you can run the test from the command line with:
+
+```
+mvn -Dtest=com.mycompany.app.AppTest test
+```
+
+### View results
+You should see a screen dump of the first page that appears after logon
